@@ -52,3 +52,12 @@ PHP Intelephense - Visual Studio Marketplace：
 	]
 }
 ```
+
+## 新窗口打开的策略
+
+```json
+{
+  "window.restoreWindows": "none",
+	"window.openFilesInNewWindow": "on"
+}
+```
