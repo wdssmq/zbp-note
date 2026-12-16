@@ -1,0 +1,43 @@
+# zbp-note
+
+> 一些有关 Z-BlogPHP 的个人知识库（事实层）。一文件一主题的原子笔记，用 #标签 分类、[[双链]] 互指。
+> 链接为相对本文件所在目录的仓库内路径。
+
+## 原子笔记（事实层）
+
+### 编辑器与工具
+- [cSpell - VSCode 插件](notes/vscode-cspell.md): 英文拼写弱提醒检查，用 cSpell.words 保留特殊命名。
+- [intelephense - VSCode 插件](notes/vscode-intelephense.md): PHP 智能提示，含 $zbp / $lang / $blogpath 常用 @var 声明。
+- [让 copilot 按指定的规则生成提交信息](notes/vscode-copilot-message.md): 用 commitMessageGeneration.instructions 指向规则文件。
+- [新窗口打开的策略](notes/vscode-window-policy.md): restoreWindows 与 openFilesInNewWindow 配置。
+- [浏览器快捷键](notes/browser-shortcuts.md): 刷新、强制刷新与开发者工具的常用组合键。
+
+### Z-BlogPHP 开发
+- [main.php 保存配置](notes/zbp-main-save-config.md): CheckIsRefererValid、SaveConfig、BuildTemplate、SetHint 与重定向的完整写法。
+- [Z-BlogPHP 页面注释中的 error](notes/zbp-page-comment-error.md): 页面注释里 3 error 的含义与调试模式 / zb_users/logs 查错。
+- [文章输出 Tag](notes/zbp-article-tags.md): 主题模板中遍历 $article.Tags 输出标签链接。
+- [CSS 和 JS 的引入代码](notes/html-css-js-include.md): 无需 type 及其他属性的最简 link / script 写法。
+- [主入口模板示例](notes/zbp-entry-template.md): html:zbp 用户代码片段的骨架与 template 包含标签。
+
+### Git
+- [git status --short 与 --porcelain](notes/git-status-porcelain.md): 人读与脚本读的区别，porcelain=v2 / -z 与干净工作区判断。
+- [从 stash 恢复文件](notes/git-restore-from-stash.md): git restore --source=stash@{0} 恢复已追踪与未追踪文件。
+
+### 运维与其他
+- [站点文件权限](notes/vps-file-permission.md): 文件夹 755、文件 644，以及 chown / chmod 批量命令。
+- [匹配全角书名式括号内容](notes/regex-fullwidth-brackets.md): 提取【】内文本的正则。
+
+## 相关链接
+
+- [Z-BlogPHP 常见问题（应用开发）](https://docs.zblogcn.com/php/dev-faq.md): 开发模式、CSRF、命名规范与打包排除。
+- [应用评审约束 review-rules.md](https://cnb.cool/zblogcn/developer-application/-/git/raw/main/.cnb/review-rules.md): 开发者应用评审直接使用的规则。
+- [zblogcn/developer-application#140 Notes](https://cnb.cool/zblogcn/developer-application/-/issues/140): 评审约束与碎碎念（捕获层）。
+- [「水坑」Z-BlogPHP 常用接口或函数](https://www.wdssmq.com/post/20190316451.html): 个人站点旧文，常用接口与函数速查。
+- [HelloZBlog/docs](https://github.com/wdssmq/HelloZBlog/tree/main/docs): 已发布的文档站（呈现层）。
+- [GesF-Lib/git-tutorial](https://cnb.cool/GesF-Lib/git-tutorial): 水水的 Git 教程（呈现层）。
+
+## 本库结构
+
+- [AGENTS.md](AGENTS.md): 给 AI 的本仓库行为约定（机器层）。
+- [journal/](journal/): 带时间戳的流水与吐槽（捕获层），可复用条目提炼到 notes/ 后留指针。
+- [docs/](docs/): 拆分后留下的归档指针，正文已迁到 notes/。
