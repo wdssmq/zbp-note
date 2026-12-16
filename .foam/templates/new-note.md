@@ -1,8 +1,13 @@
 ---
 foam_template:
-  filepath: "$FOAM_CURRENT_DIR/$FOAM_TITLE_SAFE.md"
+  filepath: "/notes/$FOAM_TITLE_SAFE.md"
   description: "New note"
+---
+---
+title: ${FOAM_TITLE}
+status: draft
 ---
 
 # ${FOAM_TITLE}
 
+#标签
