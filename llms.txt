@@ -19,6 +19,11 @@
 - [CSS 和 JS 的引入代码](notes/html-css-js-include.md): 无需 type 及其他属性的最简 link / script 写法。
 - [主入口模板示例](notes/zbp-entry-template.md): html:zbp 用户代码片段的骨架与 template 包含标签。
 
+### 应用开发
+- [应用目录与 include.php / main.php 拆分](notes/zbp-include-split.md): include.php / function.php / main.php 的拆分约定与 tab 内容包含规则。
+- [后台自带 tab 结构（Emmet）](notes/zbp-tab-structure.md): 后台 content-box tab 结构的 Emmet 表示。
+- [PHP heredoc + strtr 模板输出](notes/php-heredoc-strtr-template.md): 用 heredoc 插值与 strtr 映射替换代替拼接输出。
+
 ### Git
 - [git status --short 与 --porcelain](notes/git-status-porcelain.md): 人读与脚本读的区别，porcelain=v2 / -z 与干净工作区判断。
 - [从 stash 恢复文件](notes/git-restore-from-stash.md): git restore --source=stash@{0} 恢复已追踪与未追踪文件。
