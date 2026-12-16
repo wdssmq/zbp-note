@@ -38,7 +38,7 @@
 - [应用评审约束 review-rules.md](https://cnb.cool/zblogcn/developer-application/-/git/raw/main/.cnb/review-rules.md): 开发者应用评审直接使用的规则。
 - [zblogcn/developer-application#140 Notes](https://cnb.cool/zblogcn/developer-application/-/issues/140): 评审约束与碎碎念（捕获层）。
 - [「水坑」Z-BlogPHP 常用接口或函数](https://www.wdssmq.com/post/20190316451.html): 个人站点旧文，常用接口与函数速查。
-- [HelloZBlog/docs](https://github.com/wdssmq/HelloZBlog/tree/main/docs): 已发布的文档站（呈现层）。
+- [HelloZBlog/docs](https://wdssmq.github.io/HelloZBlog/): 已发布的文档站（呈现层）。
 - [GesF-Lib/git-tutorial](https://cnb.cool/GesF-Lib/git-tutorial): 水水的 Git 教程（呈现层）。
 
 ## 本库结构
