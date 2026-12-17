@@ -3,6 +3,8 @@ title: 应用目录与 include.php / main.php 拆分
 status: stable
 ---
 
+# Zbp Include Split
+
 - `include.php` 只放预置函数和直接被接口调用的，其他拆出去；
 - 建议拆分是，根目录下只有 `include.php` / `main.php` / `function.php` 三个，非硬性，；
     - `include.php` → `function.php` → `functions/[foo].php` / `class/[bar].php`；
@@ -15,3 +17,6 @@ status: stable
 相关：[[zbp-tab-structure]] · [[php-heredoc-strtr-template]]
 
 #zbp #应用开发
+
+[zbp-tab-structure]: zbp-tab-structure "后台自带 tab 结构（Emmet）"
+[php-heredoc-strtr-template]: php-heredoc-strtr-template "PHP heredoc + strtr 模板输出"

@@ -3,6 +3,8 @@ title: git status --short 与 --porcelain
 status: stable
 ---
 
+# Git Status Porcelain
+
 `--short` 适合快速浏览工作区状态；`--porcelain` 提供面向脚本的稳定格式，不受颜色等用户配置影响，路径相对仓库根目录。
 
 ```bash
@@ -31,3 +33,5 @@ git status --porcelain | awk '{print $2}'
 相关：[[git-restore-from-stash]]
 
 #git #cli
+
+[git-restore-from-stash]: git-restore-from-stash "从 stash 恢复文件"

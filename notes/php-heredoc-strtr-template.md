@@ -3,6 +3,8 @@ title: PHP heredoc + strtr 模板输出
 status: stable
 ---
 
+# Php Heredoc Strtr Template
+
 使用 PHP 模块语法代替拼接输出 ——
 
 ```php
@@ -29,3 +31,6 @@ $rlt= strtr($tpl, $map);
 相关：[[zbp-include-split]] · [[zbp-tab-structure]]
 
 #php #代码片段 #模板
+
+[zbp-include-split]: zbp-include-split "应用目录与 include.php / main.php 拆分"
+[zbp-tab-structure]: zbp-tab-structure "后台自带 tab 结构（Emmet）"

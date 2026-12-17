@@ -3,6 +3,8 @@ title: cSpell - VSCode 插件
 status: stable
 ---
 
+# Vscode Cspell
+
 ### 插件地址
 
 Code Spell Checker - Visual Studio Marketplace
@@ -30,3 +32,6 @@ Code Spell Checker - Visual Studio Marketplace
 相关：[[vscode-intelephense]] · [[vscode-window-policy]]
 
 #vscode #cSpell
+
+[vscode-intelephense]: vscode-intelephense "intelephense - VSCode 插件"
+[vscode-window-policy]: vscode-window-policy "新窗口打开的策略"

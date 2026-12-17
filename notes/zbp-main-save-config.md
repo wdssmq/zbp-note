@@ -3,6 +3,8 @@ title: main.php 保存配置
 status: stable
 ---
 
+# Zbp Main Save Config
+
 ```php
 // $suc 只是个人习惯，大部分时候都用不上
 $act = GetVars('act', 'GET');
@@ -38,3 +40,6 @@ if ($act == 'save') {
 相关：[[zbp-page-comment-error]] · [[zbp-entry-template]]
 
 #代码片段 #zbp
+
+[zbp-page-comment-error]: zbp-page-comment-error "Z-BlogPHP 页面注释中的 error"
+[zbp-entry-template]: zbp-entry-template "主入口模板示例"

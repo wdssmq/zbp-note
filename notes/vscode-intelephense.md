@@ -3,6 +3,8 @@ title: intelephense - VSCode 插件
 status: stable
 ---
 
+# Vscode Intelephense
+
 ### 插件地址
 
 PHP Intelephense - Visual Studio Marketplace：
@@ -20,3 +22,5 @@ PHP Intelephense - Visual Studio Marketplace：
 相关：[[vscode-cspell]]
 
 #vscode #php
+
+[vscode-cspell]: vscode-cspell "cSpell - VSCode 插件"
