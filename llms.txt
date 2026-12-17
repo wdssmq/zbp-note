@@ -11,6 +11,7 @@
 - [让 copilot 按指定的规则生成提交信息](notes/vscode-copilot-message.md): 用 commitMessageGeneration.instructions 指向规则文件。
 - [新窗口打开的策略](notes/vscode-window-policy.md): restoreWindows 与 openFilesInNewWindow 配置。
 - [浏览器快捷键](notes/browser-shortcuts.md): 刷新、强制刷新与开发者工具的常用组合键。
+- [让 AI 和你看到同一个网页](notes/ai-browser-share.md): VSCode 内置浏览器，或 Edge 开 9222 远程调试端口让 AI 连接。
 
 ### Z-BlogPHP 开发
 - [main.php 保存配置](notes/zbp-main-save-config.md): CheckIsRefererValid、SaveConfig、BuildTemplate、SetHint 与重定向的完整写法。
