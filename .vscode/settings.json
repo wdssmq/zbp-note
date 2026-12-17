@@ -15,6 +15,7 @@
   "git.postCommitCommand": "push",
   "files.exclude": {
     "_site/**": true,
+    ".git/**": true,
     ".history/**": true,
     ".venv/**": true,
   },
