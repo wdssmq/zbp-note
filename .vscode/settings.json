@@ -14,9 +14,12 @@
   "git.enableSmartCommit": false,
   "git.postCommitCommand": "push",
   "files.exclude": {
-    "_site/**": true,
     ".git/**": true,
     ".history/**": true,
+  },
+  "foam.files.exclude": {
+    "_site/**": true,
+    "AGENTS.md": true,
     ".venv/**": true,
   },
   "files.insertFinalNewline": true
