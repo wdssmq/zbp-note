@@ -3,6 +3,8 @@ title: 让 AI 和你看到同一个网页
 status: stable
 ---
 
+# Ai Browser Share
+
 VSCode 系的编辑器现在都内置浏览器，打开网页让 AI 读取和介入；
 
 还有一种方法是打开一个提供远程调试端口的浏览器窗口让 AI 连接 ——
@@ -19,3 +21,5 @@ VSCode 系的编辑器现在都内置浏览器，打开网页让 AI 读取和介
 相关：[[browser-shortcuts]]
 
 #ai #浏览器 #vscode
+
+[browser-shortcuts]: browser-shortcuts "浏览器快捷键"
