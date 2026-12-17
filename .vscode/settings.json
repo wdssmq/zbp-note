@@ -4,7 +4,6 @@
   "editor.wrappingIndent": "indent",
   "editor.overviewRulerBorder": false,
   "editor.lineHeight": 24,
-  "foam.edit.linkReferenceDefinitions": "off",
   "[markdown]": {
     "editor.quickSuggestions": {
       "other": true,
@@ -15,7 +14,9 @@
   "git.enableSmartCommit": false,
   "git.postCommitCommand": "push",
   "files.exclude": {
-    "_site/**": true
+    "_site/**": true,
+    ".history/**": true,
+    ".venv/**": true,
   },
   "files.insertFinalNewline": true
 }
