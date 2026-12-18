@@ -13,14 +13,15 @@
   },
   "git.enableSmartCommit": false,
   "git.postCommitCommand": "push",
+  "foam.edit.linkReferenceDefinitions": "true",
   "files.exclude": {
-    ".git/**": true,
-    ".history/**": true,
+    "**/.git": true,
+    "**/.history": true
   },
-  "foam.files.exclude": {
-    "_site/**": true,
-    "AGENTS.md": true,
-    ".venv/**": true,
-  },
+  "foam.files.exclude": [
+    "_site/**",
+    ".venv/**",
+    "AGENTS.md"
+  ],
   "files.insertFinalNewline": true
 }
