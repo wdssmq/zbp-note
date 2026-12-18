@@ -21,7 +21,8 @@
   "foam.files.exclude": [
     "_site/**",
     ".venv/**",
-    "AGENTS.md"
+    "AGENTS.md",
+    "**/README.md"
   ],
   "files.insertFinalNewline": true
 }
