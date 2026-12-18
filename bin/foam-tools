@@ -1,0 +1,10 @@
+#!/usr/bin/env bash
+# foam-tools 的 Git Bash 入口：自动定位仓库根并设置 FOAM_WORKSPACE。
+set -euo pipefail
+
+BIN_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+ROOT="$(cd "$BIN_DIR/.." && pwd)"
+export FOAM_WORKSPACE="${FOAM_WORKSPACE:-$ROOT}"
+PY="${PYTHON:-python3}"
+
+exec "$PY" "$BIN_DIR/foam-tools.py" "$@"

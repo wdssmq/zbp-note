@@ -1,0 +1,19 @@
+name: foam-check
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install foam-cli
+        run: npm install -g foam-cli@0.48.2
+      - name: Run foam-tools check
+        run: python3 bin/foam-tools.py check --workspace "$GITHUB_WORKSPACE"
